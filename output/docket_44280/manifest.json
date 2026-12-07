@@ -2074,6 +2074,34 @@
         }
       ],
       "status": "ok"
+    },
+    {
+      "document_id": 229607,
+      "description": "DKT 44280 STF-PIA-49 Data Request Responses",
+      "filed_date": "2026-12-02",
+      "url": "https://psc.ga.gov/search/facts-document/?documentId=229607",
+      "attachments": [
+        {
+          "filename": "dkt_44280_stf-pia-49.zip",
+          "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229607/110671",
+          "cache_name": "229607_dkt_44280_stf-pia-49.zip"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "document_id": 229636,
+      "description": "DKT 44280 STF-ASR-16 Data Request Responses",
+      "filed_date": "2026-12-04",
+      "url": "https://psc.ga.gov/search/facts-document/?documentId=229636",
+      "attachments": [
+        {
+          "filename": "dkt_44280_stf-asr-16_pd.zip",
+          "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229636/110707",
+          "cache_name": "229636_dkt_44280_stf-asr-16_pd.zip"
+        }
+      ],
+      "status": "ok"
     }
   ]
 }
