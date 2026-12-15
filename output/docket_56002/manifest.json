@@ -45,20 +45,6 @@
       "status": "ok"
     },
     {
-      "document_id": 221832,
-      "description": "STF-PIA-3 PD Data Request Responses",
-      "filed_date": "2025-03-14",
-      "url": "https://psc.ga.gov/search/facts-document/?documentId=221832",
-      "attachments": [
-        {
-          "filename": "dkt_56002_56003_stf-pia-3_pd.zip",
-          "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221832/102959",
-          "cache_name": "221832_dkt_56002_56003_stf-pia-3_pd.zip"
-        }
-      ],
-      "status": "ok"
-    },
-    {
       "document_id": 221833,
       "description": "Response to Data Request STF-LA-1PD",
       "filed_date": "2025-03-14",
